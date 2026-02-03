@@ -1,0 +1,9 @@
+A/B Testing Final Recommendation
+--------------------------------
+Control Conversion Rate: 0.1204
+Test Conversion Rate: 0.1189
+P-value: 0.21612
+
+Decision: Fail to Reject H0
+Conclusion: No statistically significant difference found.
+Business Recommendation: Do not roll out. Collect more data or test again.
